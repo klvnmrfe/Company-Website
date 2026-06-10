@@ -64,7 +64,7 @@
     "@babel/preset-env": "^7.24.0",
     "@babel/preset-react": "^7.24.0",
     "@babel/preset-typescript": "^7.24.0",
-    "@jest/globals": "^29.7.0",
+    "@jest/globals": "^30.4.1",
     "@playwright/test": "^1.56.1",
     "@testing-library/jest-dom": "^6.4.0",
     "@testing-library/react": "^14.2.0",
