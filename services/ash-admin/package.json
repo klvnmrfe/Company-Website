@@ -23,7 +23,7 @@
     "load-test:smoke": "cd load-tests && k6 run --vus 1 --duration 30s api-endpoints.test.js"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.9.1",
+    "@anthropic-ai/sdk": "^0.104.1",
     "@aws-sdk/client-s3": "^3.899.0",
     "@aws-sdk/s3-request-presigner": "^3.899.0",
     "@ducanh2912/next-pwa": "^10.2.9",
